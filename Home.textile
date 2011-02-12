@@ -1,1 +1,3 @@
 Welcome to the JSONKit wiki!
+
+I (johnezang) have enabled the github wiki for JSONKit so you, it's users, have a central place to... well, do "wiki" like things about JSONKit.  I will leave it world writable and hope the spam gods smile kindly on it.
