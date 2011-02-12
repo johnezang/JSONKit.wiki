@@ -1,0 +1,12 @@
+JSONKit is specifically designed for very high performance.
+# Links
+* [samsoffes / json-benchmarks](https://github.com/samsoffes/json-benchmarks)
+* [What's the most efficient way of converting a 10 MB JSON response into an NSDictionary?](http://stackoverflow.com/questions/4351930/whats-the-most-efficient-way-of-converting-a-10-mb-json-response-into-an-nsdicti)
+* [Cocoa JSON parsing libraries, part 2](http://psionides.jogger.pl/2010/12/12/cocoa-json-parsing-libraries-part-2/)
+
+# Twitter Comments
+* [edog1203](http://twitter.com/edog1203): Continuing to be blown away by JSONKit performance. John Engelhart rocks. [[http://t.co/2dAH5mH]] - [link](http://twitter.com/edog1203/statuses/34670506816835585)
+* [Hunter](http://twitter.com/Hunter): Wow, created a test app to look at json-framework vs. JSONKit vs. binary plist parsing. The plist is the fastest but JSONKit is close. - [link](http://twitter.com/Hunter/statuses/35766054831525888)
+* [steipete](http://twitter.com/steipete): JSONKit just provides an immersive speed boost if you cache the JSONDecoder object. - [link](http://twitter.com/steipete/statuses/35736034411024384)
+* [steipete](http://twitter.com/steipete): @tolleapps yeah u still using TouchJSON? JSONKit is like 10x faster -)[[http://t.co/UEVodfQ]] - [link](http://twitter.com/steipete/statuses/36383076686761984)
+* [steipete](http://twitter.com/steipete): @samsoffes @stig thanks! sb-json was also my bread&butter a while ago, but JSONKit is just rocket fast [[http://t.co/UEVodfQ]] - [link](http://twitter.com/steipete/statuses/36383334196060160)
