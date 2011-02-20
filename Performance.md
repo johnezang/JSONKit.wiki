@@ -10,3 +10,4 @@ JSONKit is specifically designed for very high performance.
 * [steipete](http://twitter.com/steipete): JSONKit just provides an immersive speed boost if you cache the JSONDecoder object. - [link](http://twitter.com/steipete/statuses/35736034411024384)
 * [steipete](http://twitter.com/steipete): @tolleapps yeah u still using TouchJSON? JSONKit is like 10x faster -)[[http://t.co/UEVodfQ]] - [link](http://twitter.com/steipete/statuses/36383076686761984)
 * [steipete](http://twitter.com/steipete): @samsoffes @stig thanks! sb-json was also my bread&butter a while ago, but JSONKit is just rocket fast [[http://t.co/UEVodfQ]] - [link](http://twitter.com/steipete/statuses/36383334196060160)
+* [kwigbo](http://twitter.com/kwigbo): JSONKit consumes far less memory that TouchJSON when parsing large JSON files. --> [[https://github.com/johnezang/JSONKit]] - [link](http://twitter.com/kwigbo/status/33557321653161984)
