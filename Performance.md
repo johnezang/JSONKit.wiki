@@ -16,6 +16,10 @@ JSONKit is specifically designed for very high performance.
 
 * [edog1203](http://twitter.com/edog1203): JSONKit's parsing speed (and memory footprint) continue to blow me away. Don't know how I lived without it.&nbsp;&nbsp;[&#x2197;](http://twitter.com/edog1203/statuses/39566452981903360 "Link to twitter comment")
 
+* [JaviSoto](http://twitter.com/JaviSoto): @[edog1203](http://twitter.com/edog1203) was right, JSONKit ROCKS. 3 times faster, 6 times smaller memory footprint on my test compared with SBJSON. [[http://t.co/uf9IfIJ]]&nbsp;&nbsp;[&#x2197;](http://twitter.com/JaviSoto/statuses/41446044864741376 "Link to twitter comment")
+
+* [kwigbo](http://twitter.com/kwigbo): JSONKit consumes far less memory that TouchJSON when parsing large JSON files. --> [[https://github.com/johnezang/JSONKit]]&nbsp;&nbsp;[&#x2197;](http://twitter.com/kwigbo/status/33557321653161984 "Link to twitter comment")
+
 * [Hunter](http://twitter.com/Hunter): Wow, created a test app to look at json-framework vs. JSONKit vs. binary plist parsing. The plist is the fastest but JSONKit is close.&nbsp;&nbsp;[&#x2197;](http://twitter.com/Hunter/statuses/35766054831525888 "Link to twitter comment")
 
 * [steipete](http://twitter.com/steipete): JSONKit just provides an immersive speed boost if you cache the JSONDecoder object.&nbsp;&nbsp;[&#x2197;](http://twitter.com/steipete/statuses/35736034411024384 "Link to twitter comment")
@@ -23,8 +27,6 @@ JSONKit is specifically designed for very high performance.
 * [steipete](http://twitter.com/steipete): @[tolleapps](http://twitter.com/tolleapps) yeah u still using TouchJSON? JSONKit is like 10x faster -)[http://t.co/UEVodfQ](http://t.co/UEVodfQ "http://www.cocoabuilder.com/archive/cocoa/291264-ann-jsonkit-yet-another-json-library.html")&nbsp;&nbsp;[&#x2197;](http://twitter.com/steipete/statuses/36383076686761984 "Link to twitter comment")
 
 * [steipete](http://twitter.com/steipete): @[samsoffes](http://twitter.com/samsoffes) @[stig](http://twitter.com/stig) thanks! sb-json was also my bread&butter a while ago, but JSONKit is just rocket fast [http://t.co/UEVodfQ](http://t.co/UEVodfQ "http://www.cocoabuilder.com/archive/cocoa/291264-ann-jsonkit-yet-another-json-library.html")&nbsp;&nbsp;[&#x2197;](http://twitter.com/steipete/statuses/36383334196060160 "Link to twitter comment")
-
-* [kwigbo](http://twitter.com/kwigbo): JSONKit consumes far less memory that TouchJSON when parsing large JSON files. --> [[https://github.com/johnezang/JSONKit]]&nbsp;&nbsp;[&#x2197;](http://twitter.com/kwigbo/status/33557321653161984 "Link to twitter comment")
 
 ### Twitter conversations
 
