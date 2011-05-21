@@ -6,6 +6,7 @@ JSONKit is specifically designed for very high performance.
 * [What's the most efficient way of converting a 10 MB JSON response into an NSDictionary?](http://stackoverflow.com/questions/4351930/whats-the-most-efficient-way-of-converting-a-10-mb-json-response-into-an-nsdicti)
 * [Cocoa JSON parsing libraries, part 2](http://psionides.jogger.pl/2010/12/12/cocoa-json-parsing-libraries-part-2/)
 * [JSONKit… if you want to parse really fast](http://geppyparziale.com/post/3420539977)
+* [JSON versus PLIST, the Ultimate Showdown](http://www.cocoanetics.com/2011/03/json-versus-plist-the-ultimate-showdown/)
 
 ### Twitter Comments
 
